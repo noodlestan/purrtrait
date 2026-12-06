@@ -50,4 +50,6 @@
 - Peer:
   - `solid-js` @ `^1.9.5` — SolidJS runtime.
 
+**Dependency Set:** SolidJS Lib
+
 **License:** License: Noodlestan 2025 MIT

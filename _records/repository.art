@@ -41,17 +41,6 @@
 - Dev:
   - TBD
 
-**Scripts:**
-
-- Package Script Set: Root Lifecycle
-
-**Scaffolders:**
-
-- Scaffolder Skeleton: Project Root
-- Scaffolder Files: Project Lefthook
-- Scaffolder Files: Project Package Json
-- Scaffolder Files: Project README
-- Scaffolder Files: Project Tsconfig
-- Scaffolder Files: Project Turbo
+**Dependency Set:** Root Tools, Root TS, Root Lint, Root Vite
 
 **License:** License: Noodlestan 2026 MIT

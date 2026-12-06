@@ -57,6 +57,8 @@
     "shiki": "^4"
   },
   "devDependencies": {
-    "@purrception/lang-ts": "0.1.1"
+    "@noodlestan/prettier-config-astro": "0.1.1",
+    "@purrception/lang-ts": "0.1.1",
+    "prettier-plugin-astro": "1.1.0"
   }
 }

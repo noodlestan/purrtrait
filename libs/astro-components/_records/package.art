@@ -52,4 +52,6 @@
 - Dev:
   - `@purrception/lang-ts` @ `0.1.1` — Declaration and JSDoc node types (type-only).
 
+**Dependency Set:** Astro Lib
+
 **License:** License: Noodlestan 2026 MIT
