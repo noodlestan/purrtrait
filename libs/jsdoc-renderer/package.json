@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/jsdoc-renderer",
   "version": "0.0.2",
-  "description": "Purrtrait JSDoc rendering core.",
+  "description": "Pure TypeScript implementation of the Purrtrait JSDoc rendering core: description, tags, and links accessors with link resolution, shared by every renderer.",
   "keywords": [
     "library",
     "jsdoc",

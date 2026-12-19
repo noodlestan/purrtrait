@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/lang-ts",
   "version": "0.0.12",
-  "description": "Purrtrait language: support for TypeScript @purrception/lang-ts.",
+  "description": "Adds Typescript support to Purrtrait by adapting the `@purrception/lang-ts` lightweight AST to the `@purrtrait/code-renderer` registry.",
   "keywords": [
     "library",
     "typescript",

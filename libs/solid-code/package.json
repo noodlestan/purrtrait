@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/solid-code",
   "version": "0.0.13",
-  "description": "Purrtrait renderers: SolidJS.",
+  "description": "SolidJS implementations of the Purrtrait code renderers, wiring the Typescript language support into the code rendering context.",
   "keywords": [
     "library",
     "solidjs",

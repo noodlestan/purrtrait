@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/code-renderer",
   "version": "0.0.11",
-  "description": "Purrtrait code layout.",
+  "description": "Core of the Purrtrait code rendering system; owns the rendering context, the layout entry point, and the registry through which language supports are attached.",
   "keywords": [
     "library",
     "code-visualization",

@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/view-tsx",
   "version": "0.0.11",
-  "description": "Abstractions for modelling editable TSX code.",
+  "description": "High level abstractions for modelling editable TSX code, aimed at interactive component environments such as documentation sandboxes, visual editors, and runtime JSX evaluation.",
   "keywords": [
     "library",
     "tsx",

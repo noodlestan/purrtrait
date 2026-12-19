@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/client-tsx",
   "version": "0.0.11",
-  "description": "In-browser TypeScript/TSX parsing and AST utilities.",
+  "description": "Low-level utilities for parsing, inspecting, and serializing Typescript and TSX code in the browser. Language structure only — no execution, rendering, or UI composition.",
   "keywords": [
     "library",
     "tsx",

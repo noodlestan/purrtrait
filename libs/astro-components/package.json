@@ -1,7 +1,7 @@
 {
   "name": "@purrtrait/astro-components",
   "version": "0.0.1",
-  "description": "Purrtrait Astro components.",
+  "description": "Build-time `.astro` components serializing declarations through `@purrtrait/code-renderer` and highlighting with Shiki.",
   "keywords": [
     "library",
     "rendering",
