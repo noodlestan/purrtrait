@@ -2,7 +2,7 @@
 
 ## Repository: Purrtrait
 
-**Purpose:** Host and manage the Purrtrait packages and tools, and their planning artefacts.
+**Purpose:** Host the Purrtrait packages and tools.
 
 **Description:** Monorepo containing the Purrtrait roadmap, libraries for source code transformation, rendering, and syntax highlighting, CLI tools for metadata extraction, and their backlogs.
 

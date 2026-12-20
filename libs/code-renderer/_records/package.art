@@ -2,7 +2,7 @@
 
 ## Package: Code Renderer
 
-**Purpose:** Code rendering context, layout entry point, and language support registration.
+**Purpose:** Render code via shared context, layout and language registry.
 
 **Description:** Core of the Purrtrait code rendering system; owns the rendering context, the layout entry point, and the registry through which language supports are attached.
 

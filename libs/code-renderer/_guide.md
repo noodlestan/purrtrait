@@ -1,6 +1,6 @@
 # Code Renderer
 
-The `@purrtrait/code-renderer` package provides Purrtrait code layout.
+The `@purrtrait/code-renderer` package provides the core of the Purrtrait code rendering system: rendering context, layout entry point, and language registry.
 
 ## Recommended Reading
 
