@@ -53,7 +53,7 @@
     "marked": "18.1.2"
   },
   "peerDependencies": {
-    "astro": "^7",
+    "astro": "^7.4.2",
     "shiki": "^4"
   },
   "devDependencies": {

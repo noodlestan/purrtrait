@@ -41,6 +41,11 @@
 - Dev:
   - TBD
 
-**Dependency Set:** Root Tools, Root TS, Root Lint, Root Vite
+**Dependency Set:**
+
+- Dependency Set: Root Tools
+- Dependency Set: Root TS
+- Dependency Set: Root Lint
+- Dependency Set: Root Vite
 
 **License:** License: Noodlestan 2026 MIT
