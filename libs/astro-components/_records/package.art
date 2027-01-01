@@ -42,7 +42,7 @@
 
 - Runtime:
   - `@purrtrait/code-renderer` @ `0.0.11` — Code layout and serialization.
-  - `@purrtrait/lang-ts` @ `0.0.11` — TypeScript layout and language id.
+  - `@purrtrait/lang-ts` @ `0.0.13` — TypeScript layout and language id.
   - `marked` @ `18.1.2` — Markdown parsing.
 
 - Peer:
@@ -50,7 +50,7 @@
   - `shiki` @ `^4` — Build-time syntax highlighting.
 
 - Dev:
-  - `@purrception/lang-ts` @ `0.1.1` — Declaration and JSDoc node types (type-only).
+  - `@purrception/lang-ts` @ `0.2.0` — Declaration and JSDoc node types (type-only).
 
 **Dependency Set:** Astro Lib
 
