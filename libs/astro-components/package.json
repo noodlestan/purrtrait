@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "@noodlestan/prettier-config-astro": "0.1.1",
-    "@purrception/lang-ts": "0.1.1",
+    "@purrception/lang-ts": "0.2.0",
     "prettier-plugin-astro": "1.1.0"
   }
 }

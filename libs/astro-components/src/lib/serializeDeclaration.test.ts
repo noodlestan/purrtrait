@@ -1,4 +1,8 @@
-import type { FunctionDeclaration, TypeExpressionDeclaration } from '@purrception/lang-ts';
+import type {
+	ConstantDeclaration,
+	FunctionDeclaration,
+	TypeExpressionDeclaration,
+} from '@purrception/lang-ts';
 import { PurrceptionLanguageId } from '@purrtrait/lang-ts';
 import { describe, expect, it } from 'vitest';
 
@@ -37,6 +41,24 @@ const makeTypeDeclarationFixture = (): TypeExpressionDeclaration => {
 	};
 };
 
+const makeConstantDeclarationFixture = (): ConstantDeclaration => {
+	return {
+		at: 'fixture.ts#BLOCK_TYPES',
+		lang: PurrceptionLanguageId,
+		name: 'BLOCK_TYPES',
+		private: false,
+		kind: 'constant',
+		node: {
+			description: 'Block node types known to the parser.',
+			type: {
+				kind: 'ref',
+				ref: 'Set',
+				params: [{ kind: 'primitive', primitive: 'string' }],
+			},
+		},
+	};
+};
+
 describe('serializeDeclaration', () => {
 	it('FOR a function declaration it serializes the function signature', () => {
 		const declaration = makeFunctionDeclarationFixture();
@@ -55,6 +77,14 @@ describe('serializeDeclaration', () => {
 		expect(code).toContain('UserProps');
 		expect(code).toContain('{');
 		expect(code).toContain('}');
+	});
+
+	it('FOR a constant declaration it serializes the signature without an initializer', () => {
+		const declaration = makeConstantDeclarationFixture();
+
+		const code = serializeDeclaration(declaration);
+
+		expect(code).toBe('const BLOCK_TYPES: Set<string>');
 	});
 
 	it('WHEN options are provided it honours the columns and context values', () => {

@@ -1,5 +1,6 @@
 import type {
 	ComponentDeclaration,
+	ConstantDeclaration,
 	Declaration,
 	FunctionDeclaration,
 	InterfaceDeclaration,
@@ -11,6 +12,7 @@ import type { LangTsLayoutContext } from '../../private';
 
 import {
 	layoutComponentDeclaration,
+	layoutConstantDeclaration,
 	layoutInterfaceDeclaration,
 	layoutTypeDeclaration,
 } from './declarations';
@@ -30,6 +32,8 @@ export function layoutDeclaration(
 				return layoutComponentDeclaration(context, declaration as ComponentDeclaration);
 			case 'interface':
 				return layoutInterfaceDeclaration(context, declaration as InterfaceDeclaration);
+			case 'constant':
+				return layoutConstantDeclaration(context, declaration as ConstantDeclaration);
 		}
 	}
 	console.error(`Invalid node:`, declaration);

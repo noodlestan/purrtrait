@@ -3,3 +3,4 @@ export * from './layoutComponentDeclaration';
 export * from './layoutTypeDeclaration';
 export * from './layoutFunctionDeclaration';
 export * from './layoutInterfaceDeclaration';
+export * from './layoutConstantDeclaration';
