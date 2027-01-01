@@ -147,11 +147,11 @@ Execution occurs from `$WORKSPACE/`; all work is performed in the Purrtrait chec
 
 ## Items:
 
-| Iteration / Instructions                                                                             | Status  |
-| ---------------------------------------------------------------------------------------------------- | ------- |
-| Iteration: Serialize Constant Declarations `./instructions/serialize-constant-declarations.md`       | `READY` |
-| Iteration: Verify and Fix Interface Serialization `./instructions/verify-interface-serialization.md` | `READY` |
-| Iteration: Release Purrtrait Packages `./instructions/release-purrtrait-packages.md`                 | `READY` |
+| Iteration / Instructions                                                                             | Status |
+| ---------------------------------------------------------------------------------------------------- | ------ |
+| Iteration: Serialize Constant Declarations `./instructions/serialize-constant-declarations.md`       | `DONE` |
+| Iteration: Verify and Fix Interface Serialization `./instructions/verify-interface-serialization.md` | `DONE` |
+| Iteration: Release Purrtrait Packages `./instructions/release-purrtrait-packages.md`                 | `DONE` |
 
 ### Iteration: Serialize Constant Declarations
 
@@ -183,9 +183,9 @@ Execution occurs from `$WORKSPACE/`; all work is performed in the Purrtrait chec
 
 #### Commits:
 
-| ID                                | Repository / Checkout / Branch    | Policy   | Hash  | Status     |
-| --------------------------------- | --------------------------------- | -------- | ----- | ---------- |
-| `serialize-constant-declarations` | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                                | Repository / Checkout / Branch    | Policy   | Hash      | Status      |
+| --------------------------------- | --------------------------------- | -------- | --------- | ----------- |
+| `serialize-constant-declarations` | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | `0fd0b0a` | `COMMITTED` |
 
 ##### Commit: `serialize-constant-declarations`
 
@@ -226,9 +226,9 @@ build(lang-ts): Serialize constant declarations.
 
 #### Commits:
 
-| ID                               | Repository / Checkout / Branch    | Policy   | Hash  | Status     |
-| -------------------------------- | --------------------------------- | -------- | ----- | ---------- |
-| `verify-interface-serialization` | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                               | Repository / Checkout / Branch    | Policy   | Hash      | Status      |
+| -------------------------------- | --------------------------------- | -------- | --------- | ----------- |
+| `verify-interface-serialization` | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | `c2eb4c1` | `COMMITTED` |
 
 ##### Commit: `verify-interface-serialization`
 
@@ -272,10 +272,10 @@ fix(lang-ts): Fix interface serialization spacing and generic context.
 
 #### Commits:
 
-| ID                         | Repository / Checkout / Branch    | Policy   | Hash  | Status     |
-| -------------------------- | --------------------------------- | -------- | ----- | ---------- |
-| `release-lang-ts`          | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
-| `release-astro-components` | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                         | Repository / Checkout / Branch    | Policy   | Hash      | Status      |
+| -------------------------- | --------------------------------- | -------- | --------- | ----------- |
+| `release-lang-ts`          | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | `eed74f4` | `COMMITTED` |
+| `release-astro-components` | Purrtrait / `$PURRTRAIT` / `main` | `NOPUSH` | `a0926ee` | `COMMITTED` |
 
 ##### Commit: `release-lang-ts`
 
