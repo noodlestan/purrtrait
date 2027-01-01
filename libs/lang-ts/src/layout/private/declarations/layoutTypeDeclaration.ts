@@ -24,7 +24,7 @@ export function layoutTypeDeclaration(
 		keywordToken('type'),
 		spaceToken(),
 		identifierToken(name),
-		...layoutGenerics(context, node.generic),
+		...layoutGenerics(genericCtx, node.generic),
 		spaceToken(),
 		symbolToken('='),
 		spaceToken(),

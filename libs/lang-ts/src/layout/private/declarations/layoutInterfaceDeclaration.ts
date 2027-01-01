@@ -25,7 +25,7 @@ export function layoutInterfaceDeclaration(
 		keywordToken('interface'),
 		spaceToken(),
 		identifierToken(name),
-		...layoutGenerics(context, node.generic),
+		...layoutGenerics(genericCtx, node.generic),
 		...(node.heritage?.length ? [spaceToken(), keywordToken('extends'), spaceToken()] : []),
 		...eachExpression(
 			genericCtx,
@@ -33,7 +33,7 @@ export function layoutInterfaceDeclaration(
 			(genericCtx, heritage) => layoutExpression(genericCtx, heritage),
 			() => [symbolToken(','), spaceToken()],
 		),
-		...(node.heritage ? [spaceToken()] : []),
+		spaceToken(),
 		symbolToken('{'),
 		spaceToken(),
 		block(
